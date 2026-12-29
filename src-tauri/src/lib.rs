@@ -222,6 +222,7 @@ pub fn run() {
             modules::installed_components,
             modules::modules_dir,
             modules::latest_component,
+            modules::zapret_versions,
             modules::install_component,
             modules::uninstall_component,
             modules::release_notes,
